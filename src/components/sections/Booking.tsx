@@ -105,7 +105,7 @@ export default function Booking() {
                 <a href="#dat-lich" onClick={(e) => e.preventDefault()} className="self-start pl-11 text-[0.95rem] text-ink/75 underline decoration-ink/40 underline-offset-[7px] transition-colors hover:text-ink hover:decoration-gold">Điều khoản và chính sách riêng tư</a>
               </div>
               <div className="flex flex-col gap-5 sm:flex-row sm:items-center md:col-span-2">
-                <button type="submit" disabled={status === "sending"} className="btn btn-dark min-h-[4.5rem] justify-center disabled:opacity-60 max-sm:w-full">
+                <button type="submit" disabled={status === "sending"} className="btn btn-dark self-start px-6 py-3 text-[0.66rem] tracking-[0.2em] disabled:opacity-60">
                   <span>{status === "sending" ? "Đang gửi…" : "Gửi yêu cầu"}</span>
                   <ArrowRight className="h-4 w-4" />
                 </button>

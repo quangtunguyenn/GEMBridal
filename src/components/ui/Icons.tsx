@@ -27,7 +27,7 @@ export const Pin = ({ className }: P) => (
 /** Official Zalo logo (colour). */
 export const Chat = ({ className }: P) => (
   // eslint-disable-next-line @next/next/no-img-element
-  <img src="/brand/zalo.svg" alt="" width={24} height={24} className={className} draggable={false} aria-hidden />
+  <img src="/brand/zalo-icon.svg" alt="" width={24} height={24} className={className} draggable={false} aria-hidden />
 );
 export const Messenger = ({ className }: P) => (
   <svg {...base} className={className} aria-hidden><path d="M12 3C7 3 3.5 6.6 3.5 11c0 2.4 1.1 4.5 2.8 5.9V21l3.2-1.8c.8.2 1.6.3 2.5.3 5 0 8.5-3.600 8.500-8.500S17 3 12 3Z" /><path d="m7.500 13.500 3.500-3.700 2.200 2.200 3.300-2.700" /></svg>

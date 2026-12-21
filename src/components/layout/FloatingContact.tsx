@@ -13,17 +13,18 @@ export default function FloatingContact() {
     return () => window.removeEventListener("scroll", on);
   }, []);
   const vis = show ? "opacity-100 translate-y-0" : "pointer-events-none opacity-0 translate-y-6";
-  const round = "grid h-14 w-14 place-items-center rounded-full border border-gold/50 bg-coffee/85 text-champagne shadow-xl backdrop-blur transition hover:bg-gold hover:text-ink";
+  const round = "grid h-12 w-12 place-items-center rounded-full border border-gold/50 bg-coffee/85 text-champagne shadow-xl backdrop-blur transition hover:bg-gold hover:text-ink";
   return (
     <>
       {/* desktop */}
-      <div className={`fixed bottom-6 right-6 z-40 hidden flex-col items-center gap-3 transition-all duration-700 md:flex ${vis}`}>
-        <a href={site.phoneHref} aria-label={`Gọi ${site.phone}`} className={`${round} fc-wiggle !bg-gold !text-ink hover:!bg-ivory`}><Phone className="h-6 w-6" /></a>
-        <a href={site.messenger} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Messenger" className={`${round} fc-wiggle`}><Messenger className="h-6 w-6" /></a>
+      <div className={`fixed bottom-6 right-6 z-40 hidden flex-col items-center gap-2.5 transition-all duration-700 md:flex ${vis}`}>
+        <a href={site.phoneHref} aria-label={`Gọi ${site.phone}`} className={`${round} fc-wiggle !bg-gold !text-ink hover:!bg-ivory`}><Phone className="h-5 w-5" /></a>
+        <a href={site.messenger} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Messenger" className={`${round} fc-wiggle`}><Messenger className="h-5 w-5" /></a>
         {/* full Zalo app icon (not inside a round button) */}
-        <a href={site.zalo} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo" className="fc-wiggle block rounded-[0.95rem] shadow-xl ring-1 ring-gold/60 transition-shadow hover:ring-gold">
+        <a href={site.zalo} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo" className="fc-wiggle block">
+          {/* the full Zalo app icon – no frame, border or extra rounding */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/zalo.svg" alt="" width={56} height={56} className="h-14 w-14 rounded-[0.95rem]" draggable={false} />
+          <img src="/brand/zalo-icon.svg" alt="" width={48} height={48} className="block h-12 w-12" draggable={false} />
         </a>
       </div>
       {/* mobile bar */}
