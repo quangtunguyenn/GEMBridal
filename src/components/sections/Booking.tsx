@@ -105,10 +105,12 @@ export default function Booking() {
                 </button>
                 <a href="#dat-lich" onClick={(e) => e.preventDefault()} className="self-start pl-11 text-[0.95rem] text-ink/75 underline decoration-ink/40 underline-offset-[7px] transition-colors hover:text-ink hover:decoration-gold">Điều khoản và chính sách riêng tư</a>
               </div>
-                <button type="submit" disabled={status === "sending"} className="btn btn-dark shrink-0 self-start px-6 py-3 md:self-auto text-[0.66rem] tracking-[0.2em] disabled:opacity-60">
-                  <span>{status === "sending" ? "Đang gửi…" : "Gửi yêu cầu"}</span>
-                  <ArrowRight className="h-4 w-4" />
-                </button>
+                <div className="pl-11 md:pl-0 md:shrink-0">
+                  <button type="submit" disabled={status === "sending"} className="btn btn-dark px-6 py-3 text-[0.66rem] tracking-[0.2em] disabled:opacity-60">
+                    <span>{status === "sending" ? "Đang gửi…" : "Gửi yêu cầu"}</span>
+                    <ArrowRight className="h-4 w-4" />
+                  </button>
+                </div>
               </div>
               {status === "error" && <p role="alert" className="text-sm text-red-700 md:col-span-2">Chưa gửi được. Vui lòng thử lại hoặc gọi {site.phone}.</p>}
             </form>
