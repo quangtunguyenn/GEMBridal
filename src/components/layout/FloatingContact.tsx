@@ -17,10 +17,14 @@ export default function FloatingContact() {
   return (
     <>
       {/* desktop */}
-      <div className={`fixed bottom-6 right-6 z-40 hidden flex-col gap-3 transition-all duration-700 md:flex ${vis}`}>
-        <a href={site.messenger} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Messenger" className={round}><Messenger className="h-6 w-6" /></a>
-        <a href={site.zalo} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo" className={round}><ZaloMark className="h-7 w-7" /></a>
-        <a href={site.phoneHref} aria-label={`Gọi ${site.phone}`} className={`${round} !bg-gold !text-ink hover:!bg-ivory`}><Phone className="h-6 w-6" /></a>
+      <div className={`fixed bottom-6 right-6 z-40 hidden flex-col items-center gap-3 transition-all duration-700 md:flex ${vis}`}>
+        <a href={site.phoneHref} aria-label={`Gọi ${site.phone}`} className={`${round} fc-wiggle !bg-gold !text-ink hover:!bg-ivory`}><Phone className="h-6 w-6" /></a>
+        <a href={site.messenger} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Messenger" className={`${round} fc-wiggle`}><Messenger className="h-6 w-6" /></a>
+        {/* full Zalo app icon (not inside a round button) */}
+        <a href={site.zalo} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo" className="fc-wiggle block rounded-[0.95rem] shadow-xl ring-1 ring-gold/60 transition-shadow hover:ring-gold">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/zalo.svg" alt="" width={56} height={56} className="h-14 w-14 rounded-[0.95rem]" draggable={false} />
+        </a>
       </div>
       {/* mobile bar */}
       <div className={`fixed inset-x-3 bottom-3 z-40 grid grid-cols-3 overflow-hidden rounded-full border border-gold/40 bg-coffee/90 text-champagne shadow-2xl backdrop-blur-xl transition-all duration-700 md:hidden ${vis}`}>

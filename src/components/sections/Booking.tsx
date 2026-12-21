@@ -4,7 +4,7 @@ import Photo from "@/components/ui/Photo";
 import Reveal from "@/components/ui/Reveal";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { site } from "@/data/site";
-import { ArrowRight, Chat } from "@/components/ui/Icons";
+import { ArrowRight } from "@/components/ui/Icons";
 import Select from "@/components/ui/Select";
 
 const interests = ["Chưa xác định, cần tư vấn", "Ballgown", "Corset", "Voan & ren", "Organza", "Áo dài cưới"];
@@ -96,19 +96,19 @@ export default function Booking() {
                 <textarea id="b-note" name="note" rows={3} placeholder="Ghi chú" className={`${field} resize-none`} />
                 <label htmlFor="b-note" className={lab}>Ghi chú (ngày cưới, concept mong muốn…)</label>
               </div>
-              <div className="mt-2 flex flex-col gap-5 sm:flex-row sm:items-center md:col-span-2">
+              <div className="mt-2 flex flex-col gap-4 md:col-span-2">
+                {/* decorative only – intentionally inert */}
+                <button type="button" role="checkbox" aria-checked={false} onClick={(e) => e.preventDefault()} className="group flex items-center gap-4 text-left text-[0.95rem] text-ink/85">
+                  <span className="h-7 w-7 shrink-0 border border-ink/70 transition-colors duration-300 group-hover:border-gold" />
+                  <span>Tôi đã đọc và đồng ý với điều khoản và chính sách riêng tư</span>
+                </button>
+                <a href="#dat-lich" onClick={(e) => e.preventDefault()} className="self-start pl-11 text-[0.95rem] text-ink/75 underline decoration-ink/40 underline-offset-[7px] transition-colors hover:text-ink hover:decoration-gold">Điều khoản và chính sách riêng tư</a>
+              </div>
+              <div className="flex flex-col gap-5 sm:flex-row sm:items-center md:col-span-2">
                 <button type="submit" disabled={status === "sending"} className="btn btn-dark min-h-[4.5rem] justify-center disabled:opacity-60 max-sm:w-full">
                   <span>{status === "sending" ? "Đang gửi…" : "Gửi yêu cầu"}</span>
                   <ArrowRight className="h-4 w-4" />
                 </button>
-                <a href={site.zalo} target="_blank" rel="noopener noreferrer" className="group flex min-h-[4.5rem] w-full items-center gap-4 border sm:w-auto border-ink/15 py-3 pl-4 pr-5 transition-colors duration-500 hover:border-gold hover:bg-ivory/60">
-                  <Chat className="h-11 w-11 shrink-0 rounded-[0.7rem] shadow-[0_8px_18px_-8px_rgba(28,22,16,0.55)] transition-transform duration-500 group-hover:scale-105" />
-                  <span className="leading-tight">
-                    <span className="eyebrow block text-[0.58rem] text-taupe">Nhắn Zalo ngay</span>
-                    <span className="font-display mt-1 block text-[1.45rem] text-ink">{site.phone}</span>
-                  </span>
-                  <ArrowRight className="ml-auto h-4 w-4 shrink-0 sm:ml-3 text-ink/50 transition-transform duration-500 group-hover:translate-x-1 group-hover:text-gold" />
-                </a>
               </div>
               {status === "error" && <p role="alert" className="text-sm text-red-700 md:col-span-2">Chưa gửi được. Vui lòng thử lại hoặc gọi {site.phone}.</p>}
             </form>
