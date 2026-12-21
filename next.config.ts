@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 92],
     minimumCacheTTL: 31536000,
     deviceSizes: [360, 480, 640, 828, 1080, 1440, 1920],
   },
