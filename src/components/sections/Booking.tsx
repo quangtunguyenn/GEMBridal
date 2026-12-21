@@ -96,7 +96,8 @@ export default function Booking() {
                 <textarea id="b-note" name="note" rows={3} placeholder="Ghi chú" className={`${field} resize-none`} />
                 <label htmlFor="b-note" className={lab}>Ghi chú (ngày cưới, concept mong muốn…)</label>
               </div>
-              <div className="mt-2 flex flex-col gap-4 md:col-span-2">
+              <div className="mt-2 flex flex-col gap-7 md:col-span-2 md:flex-row md:items-center md:justify-between md:gap-10">
+              <div className="flex flex-col gap-4">
                 {/* decorative only – intentionally inert */}
                 <button type="button" role="checkbox" aria-checked={false} onClick={(e) => e.preventDefault()} className="group flex items-center gap-4 text-left text-[0.95rem] text-ink/85">
                   <span className="h-7 w-7 shrink-0 border border-ink/70 transition-colors duration-300 group-hover:border-gold" />
@@ -104,8 +105,7 @@ export default function Booking() {
                 </button>
                 <a href="#dat-lich" onClick={(e) => e.preventDefault()} className="self-start pl-11 text-[0.95rem] text-ink/75 underline decoration-ink/40 underline-offset-[7px] transition-colors hover:text-ink hover:decoration-gold">Điều khoản và chính sách riêng tư</a>
               </div>
-              <div className="flex flex-col gap-5 sm:flex-row sm:items-center md:col-span-2">
-                <button type="submit" disabled={status === "sending"} className="btn btn-dark self-start px-6 py-3 text-[0.66rem] tracking-[0.2em] disabled:opacity-60">
+                <button type="submit" disabled={status === "sending"} className="btn btn-dark shrink-0 self-start px-6 py-3 md:self-auto text-[0.66rem] tracking-[0.2em] disabled:opacity-60">
                   <span>{status === "sending" ? "Đang gửi…" : "Gửi yêu cầu"}</span>
                   <ArrowRight className="h-4 w-4" />
                 </button>

@@ -66,9 +66,9 @@ export default function Showroom() {
             <p className="flex items-start gap-3"><Pin className="mt-0.5 h-5 w-5 shrink-0 text-gold" />{site.address}</p>
             <p className="flex items-start gap-3"><Phone className="mt-0.5 h-5 w-5 shrink-0 text-gold" /><a href={site.phoneHref} className="u-link">{site.phone}</a></p>
           </Reveal>
-          <Reveal delay={360} className="mt-10 flex flex-wrap gap-4">
-            <Button href="#dat-lich" variant="gold" onClick={(e) => { e.preventDefault(); scrollToId("#dat-lich"); }}>Đặt lịch thử váy</Button>
-            <Button href={site.mapsDirections} variant="light" external>Chỉ đường</Button>
+          <Reveal delay={360} className="mt-10 grid max-w-[34rem] gap-4 sm:grid-cols-2">
+            <Button href="#dat-lich" variant="gold" className="justify-between" onClick={(e) => { e.preventDefault(); scrollToId("#dat-lich"); }}>Đặt lịch thử váy</Button>
+            <Button href={site.mapsDirections} variant="light" external className="justify-between" icon={<Pin className="h-4 w-4" />}>Chỉ đường</Button>
           </Reveal>
         </div>
       </div>

@@ -6,7 +6,7 @@ import { site, nav } from "@/data/site";
 import Reveal from "@/components/ui/Reveal";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Magnetic from "@/components/ui/Magnetic";
-import { ArrowUpRight, Facebook, Mail, Messenger, Phone, Pin } from "@/components/ui/Icons";
+import { Facebook, Mail, Messenger, Phone, Pin } from "@/components/ui/Icons";
 import { scrollToId } from "@/lib/scroll";
 
 export default function Contact() {
@@ -49,7 +49,7 @@ export default function Contact() {
             />
             <div className="absolute bottom-4 left-4">
               <Magnetic>
-                <a href={site.mapsDirections} target="_blank" rel="noopener noreferrer" className="btn btn-gold !px-5 !py-3"><span>Chỉ đường</span><ArrowUpRight className="h-4 w-4" /></a>
+                <a href={site.mapsDirections} target="_blank" rel="noopener noreferrer" className="btn btn-gold !px-5 !py-3"><span>Chỉ đường</span><Pin className="h-4 w-4" /></a>
               </Magnetic>
             </div>
           </div>
