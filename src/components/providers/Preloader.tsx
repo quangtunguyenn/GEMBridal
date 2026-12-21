@@ -31,7 +31,12 @@ export default function Preloader() {
       .fromTo(".pl-word", { yPercent: 110 }, { yPercent: 0, duration: 0.8, ease: "expo.out" }, 0.15)
       .to(".pl-inner", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, ">0.1")
       .to(el, { yPercent: -100, duration: 0.9, ease: "expo.inOut" }, ">-0.1");
+    // failsafe: never let the intro hang the page (e.g. a throttled background tab)
+    const failsafe = window.setTimeout(() => {
+      if (!finished) tl.progress(1);
+    }, 4500);
     return () => {
+      window.clearTimeout(failsafe);
       tl.kill();
       // keep lock count balanced (React strict mode runs effects twice in dev)
       if (!finished) lockScroll(false);
