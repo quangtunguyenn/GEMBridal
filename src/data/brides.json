@@ -1,0 +1,140 @@
+{
+ "fb1": [
+  {
+   "src": "/brides/fb1-01.webp",
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "src": "/brides/fb1-02.webp",
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "src": "/brides/fb1-03.webp",
+   "w": 1280,
+   "h": 851
+  },
+  {
+   "src": "/brides/fb1-04.webp",
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "src": "/brides/fb1-05.webp",
+   "w": 854,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb1-06.webp",
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "src": "/brides/fb1-07.webp",
+   "w": 851,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb1-08.webp",
+   "w": 1280,
+   "h": 854
+  }
+ ],
+ "fb2": [
+  {
+   "src": "/brides/fb2-01.webp",
+   "w": 860,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb2-02.webp",
+   "w": 971,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb2-03.webp",
+   "w": 970,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb2-04.webp",
+   "w": 860,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb2-05.webp",
+   "w": 859,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb2-06.webp",
+   "w": 860,
+   "h": 1280
+  }
+ ],
+ "fb3": [
+  {
+   "src": "/brides/fb3-01.webp",
+   "w": 854,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb3-02.webp",
+   "w": 854,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb3-03.webp",
+   "w": 854,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb3-04.webp",
+   "w": 854,
+   "h": 1280
+  }
+ ],
+ "fb4": [
+  {
+   "src": "/brides/fb4-01.webp",
+   "w": 1280,
+   "h": 858
+  },
+  {
+   "src": "/brides/fb4-02.webp",
+   "w": 1280,
+   "h": 857
+  },
+  {
+   "src": "/brides/fb4-03.webp",
+   "w": 856,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb4-04.webp",
+   "w": 857,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb4-05.webp",
+   "w": 858,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb4-06.webp",
+   "w": 856,
+   "h": 1280
+  },
+  {
+   "src": "/brides/fb4-07.webp",
+   "w": 1280,
+   "h": 857
+  },
+  {
+   "src": "/brides/fb4-08.webp",
+   "w": 860,
+   "h": 1280
+  }
+ ]
+}
