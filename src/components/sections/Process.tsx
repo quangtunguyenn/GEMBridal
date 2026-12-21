@@ -89,7 +89,7 @@ export default function Process() {
       <div className="pr-stage relative flex flex-col justify-center overflow-hidden pb-20 pt-[21rem] lg:min-h-[100svh] lg:py-0 lg:pt-[var(--header-h)]">
         {/* background photo – a banner above the copy on mobile, a full-bleed backdrop (mirrored so she sits on the right) on desktop */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-[27rem] lg:inset-0 lg:h-auto">
-          <Image src="/images/process-bg.webp" alt="" fill sizes="(min-width:1024px) 100vw, 700px" quality={72} className="object-cover object-[8%_30%] lg:-scale-x-100 lg:object-[50%_0%]" />
+          <Image src="/images/process-bg.webp" alt="" fill sizes="(min-width:1024px) 100vw, 700px" className="object-cover object-[8%_30%] lg:-scale-x-100 lg:object-[50%_0%]" />
           {/* mobile: fade the banner into the page */}
           <div className="absolute inset-0 lg:hidden" style={{ background: "linear-gradient(to bottom, rgba(250,248,243,.55) 0%, rgba(250,248,243,0) 16%, rgba(250,248,243,0) 52%, #faf8f3 100%)" }} />
           {/* desktop: keep her visible on the right, fade the edges into ivory so the copy stays legible */}
