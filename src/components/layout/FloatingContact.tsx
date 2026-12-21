@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { site } from "@/data/site";
-import { Chat, Messenger, Phone } from "@/components/ui/Icons";
+import { Messenger, Phone, ZaloMark } from "@/components/ui/Icons";
 import { scrollToId } from "@/lib/scroll";
 
 export default function FloatingContact() {
@@ -19,13 +19,13 @@ export default function FloatingContact() {
       {/* desktop */}
       <div className={`fixed bottom-6 right-6 z-40 hidden flex-col gap-3 transition-all duration-700 md:flex ${vis}`}>
         <a href={site.messenger} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Messenger" className={round}><Messenger className="h-6 w-6" /></a>
-        <a href={site.zalo} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo" className={round}><Chat className="h-8 w-8" /></a>
+        <a href={site.zalo} target="_blank" rel="noopener noreferrer" aria-label="Nhắn Zalo" className={round}><ZaloMark className="h-7 w-7" /></a>
         <a href={site.phoneHref} aria-label={`Gọi ${site.phone}`} className={`${round} !bg-gold !text-ink hover:!bg-ivory`}><Phone className="h-6 w-6" /></a>
       </div>
       {/* mobile bar */}
       <div className={`fixed inset-x-3 bottom-3 z-40 grid grid-cols-3 overflow-hidden rounded-full border border-gold/40 bg-coffee/90 text-champagne shadow-2xl backdrop-blur-xl transition-all duration-700 md:hidden ${vis}`}>
         <a href={site.phoneHref} className="flex items-center justify-center gap-2 py-3.5 text-xs tracking-widest uppercase"><Phone className="h-4 w-4" />Gọi</a>
-        <a href={site.zalo} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 border-x border-gold/30 py-3.5 text-xs tracking-widest uppercase"><Chat className="h-6 w-6" />Zalo</a>
+        <a href={site.zalo} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 border-x border-gold/30 py-3.5 text-xs tracking-widest uppercase"><ZaloMark className="h-6 w-6" />Zalo</a>
         <a href="#dat-lich" onClick={(e) => { e.preventDefault(); scrollToId("#dat-lich"); }} className="flex items-center justify-center bg-gold py-3.5 text-xs font-medium tracking-widest text-ink uppercase">Đặt lịch</a>
       </div>
     </>

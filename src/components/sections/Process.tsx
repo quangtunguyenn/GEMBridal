@@ -87,14 +87,14 @@ export default function Process() {
   return (
     <section ref={root} id="hanh-trinh" className="relative bg-ivory text-ink">
       <div className="pr-stage relative flex flex-col justify-center overflow-hidden pb-20 pt-[21rem] lg:min-h-[100svh] lg:py-0 lg:pt-[var(--header-h)]">
-        {/* background photo – a banner above the copy on mobile, a full-bleed backdrop (mirrored so she sits on the right) on desktop */}
+        {/* background photo – a banner above the copy on mobile, a full-bleed backdrop on desktop */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-[27rem] lg:inset-0 lg:h-auto">
-          <Image src="/images/process-bg.webp" alt="" fill sizes="(min-width:1024px) 100vw, 700px" className="object-cover object-[8%_30%] lg:-scale-x-100 lg:object-[50%_0%]" />
+          <Image src="/images/process-atelier.webp" alt="" fill sizes="(min-width:1024px) 100vw, 700px" className="object-cover object-[52%_0%] lg:object-[50%_0%]" />
           {/* mobile: fade the banner into the page */}
           <div className="absolute inset-0 lg:hidden" style={{ background: "linear-gradient(to bottom, rgba(250,248,243,.55) 0%, rgba(250,248,243,0) 16%, rgba(250,248,243,0) 52%, #faf8f3 100%)" }} />
           {/* desktop: keep her visible on the right, fade the edges into ivory so the copy stays legible */}
-          <div className="absolute inset-0 hidden lg:block" style={{ background: "linear-gradient(to bottom, rgba(250,248,243,.9) 0%, rgba(250,248,243,0) 22%, rgba(250,248,243,0) 55%, #faf8f3 92%)" }} />
-          <div className="absolute inset-0 hidden lg:block" style={{ background: "linear-gradient(to right, rgba(250,248,243,.96) 0%, rgba(250,248,243,.8) 28%, rgba(250,248,243,0) 58%)" }} />
+          <div className="absolute inset-0 hidden lg:block" style={{ background: "linear-gradient(to bottom, rgba(250,248,243,.9) 0%, rgba(250,248,243,0) 22%, rgba(250,248,243,0) 46%, #faf8f3 70%)" }} />
+          <div className="absolute inset-0 hidden lg:block" style={{ background: "linear-gradient(to right, rgba(250,248,243,.96) 0%, rgba(250,248,243,.82) 30%, rgba(250,248,243,0) 62%)" }} />
         </div>
         <div className="relative mx-auto w-full max-w-[1500px] px-5 md:px-10">
           <div className="mb-10 max-w-xl lg:mb-14">

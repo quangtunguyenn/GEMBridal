@@ -102,7 +102,7 @@ export default function Booking() {
                   <ArrowRight className="h-4 w-4" />
                 </button>
                 <a href={site.zalo} target="_blank" rel="noopener noreferrer" className="group flex min-h-[4.5rem] w-full items-center gap-4 border sm:w-auto border-ink/15 py-3 pl-4 pr-5 transition-colors duration-500 hover:border-gold hover:bg-ivory/60">
-                  <Chat className="h-11 w-11 shrink-0 rounded-[0.7rem] shadow-[0_8px_18px_-8px_rgba(191,154,72,0.7)] transition-transform duration-500 group-hover:scale-105" />
+                  <Chat className="h-11 w-11 shrink-0 rounded-[0.7rem] shadow-[0_8px_18px_-8px_rgba(28,22,16,0.55)] transition-transform duration-500 group-hover:scale-105" />
                   <span className="leading-tight">
                     <span className="eyebrow block text-[0.58rem] text-taupe">Nhắn Zalo ngay</span>
                     <span className="font-display mt-1 block text-[1.45rem] text-ink">{site.phone}</span>
