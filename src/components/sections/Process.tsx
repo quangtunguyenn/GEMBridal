@@ -89,9 +89,11 @@ export default function Process() {
       <div className="pr-stage relative flex flex-col justify-center overflow-hidden py-20 lg:min-h-[100svh] lg:py-0 lg:pt-[var(--header-h)]">
         {/* background photo: fades into ivory toward the top / left so the copy stays legible */}
         <div aria-hidden className="pointer-events-none absolute inset-0">
-          <Image src="/images/process.jpg" alt="" fill sizes="100vw" quality={70} className="object-cover object-[72%_20%] lg:object-[50%_30%]" />
-          <div className="absolute inset-0 bg-gradient-to-b from-ivory from-[34%] via-ivory/70 via-[58%] to-ivory/10" />
-          <div className="absolute inset-0 bg-gradient-to-r from-ivory/90 via-ivory/35 to-transparent lg:from-ivory/85 lg:via-ivory/20" />
+          <Image src="/images/process.jpg" alt="" fill sizes="100vw" quality={70} className="object-cover object-[70%_0%] lg:object-[50%_0%]" />
+          {/* wash: keeps the head/dress visible on the right, fades the wall into ivory at the edges and hides the dark floor */}
+          <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(250,248,243,.9) 0%, rgba(250,248,243,0) 24%, rgba(250,248,243,0) 46%, #faf8f3 70%)" }} />
+          <div className="absolute inset-0 bg-ivory/50 lg:bg-transparent" />
+          <div className="absolute inset-0" style={{ background: "linear-gradient(to right, rgba(250,248,243,.96) 0%, rgba(250,248,243,.82) 30%, rgba(250,248,243,0) 62%)" }} />
         </div>
         <div className="relative mx-auto w-full max-w-[1500px] px-5 md:px-10">
           <div className="mb-10 max-w-xl lg:mb-14">
